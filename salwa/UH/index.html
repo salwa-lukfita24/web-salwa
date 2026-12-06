@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Portfolio</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+    <body bgcolor="lightblue">             
+        <header class="main header">
+            <div class="header-container">
+                <div class="brand"><h1>XI TKJ 2</h1></div>
+                <nav class="main-nav ">  
+                    <ul>
+                        <li><a href="AboutMe">AboutMe</a></li>
+                        <li><a href="Skill">Skill</a></li>
+                        <li><a href="Experience">Experience</a></li>
+                        <li><a href="Galery">Galery</a></li>
+                    </ul>
+        </header>
+        <hr>
+        <center><h1 style="color: rgb(224, 35, 196); ">Selamat Datang di My Portfolio</h1>
+        <p>Hallo, ini halaman portofolio saya. Ada beberapa hal yang ingin sampaikan ke Anda semuanya</p></center>
+        <h2>A. Biodata Diri</h2>
+        <div class="table-container"></div>
+        <table border="1" cellpadding="5" cellspacing="0">
+             <tr>
+                <th>Foto</th>
+                <td><img src="/images/sawal.jpg.png" width="100" height="100"></td>
+            </tr>
+           
+                <th>Nama</th>
+                <td>Salwa Lukfitasari</td>
+            
+            <tr>
+                <th>Alamat</th>
+                <td>Gandusari, Blitar</td>
+            </tr>
+            <tr><th>No. HP</th>
+            <td><a href="https://wa.me/085706748570" target="_blank">Chat Me</a></td></tr>
+            <tr>
+                <th>Siswi</th>
+                <td>Teknik Komputer dan Jaringan</td>
+            </tr>
+            <tr>
+                <th>Pengalaman</th>
+                <td>
+                    Belajar struktur jaringan komputer
+                    Belajar Mikrotik
+                    Belajar membuat website sderhana
+                    Belajar membuat portofolio sederhana
+                </td>
+            </tr>
+            <tr>
+                <th>Trainer</th>
+                <td><ul><li>Google Master Trainer</li>
+                <li>Trainer Mikrotik</li></ul></td>
+            </tr>
+        </table>
+        <br>
+        <h3>B. Saling Berkenalan</h3>       
+        <div class="from-box">
+            <form >           
+                <label for="name">Nama:</label>
+                <input type="text" id="name" name="name"><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="gender">Jenis Kelamin:</label>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Laki-laki</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Perempuan</label><br><br>  
+                <label for ="tempat">Tempat Lahir:</label>
+                <select id="tempat" name="tempat">
+                    <option value="">pilih</option>
+                    <option value="blitar">Blitar</option>
+                    <option value="malang">Malang</option>
+                    <option value="surabaya">Surabaya</option>
+                    <option value="jakarta">Jakarta</option>
+                </select><br><br>
+                <label for="tanggal">Tanggal Lahir</label>
+                <input type="date" id=" tanggal" name="tanggal"><br><br>
+                <label for="criteria">Ciri Khas:</label>
+                <input type="checkbox" id="friendly" name="criteria" value="friendly"> 
+                <label for="friendly">Ramah</label><br>
+                <input type="checkbox" id="cakep" name="criteria" value="cakep">
+                <label for="cakep">Cakep</label><br>
+                <label for="message">Pesan:</label><br>
+                <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+                <input type="submit" value="continue">
+        </form>
+        <footer>
+            <hr style="width: 100%; border: 2px solid rgb(235, 235, 239);">
+            <p>&copy; 2026 Salwa Lukfitasari. All rights reserved.</p>
+            <a href="https://www.instagram.com/salwa_lukfitasa.id" target="_blank">
+                <img src= IG.jpg width="10" height="10">
+           </a>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,77 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.main-header {
+    background-color: lightblue;
+    padding: 20px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand h1 {
+    margin: 0;
+}
+
+.main-nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: blue;
+}
+.header-container {
+    width: 90%;
+    margin: 0 auto;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.form-group.top-align {
+    align-items: flex-start;
+}
+
+.colon {
+    width: 100%;
+}
+.form-box input[type="text"],
+.form-box input[type="email"],
+.form-box input[type="date"],
+.form-box input select,
+.form-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cad1f0;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-box input[type="radio"],
+.form-box input[type="checkbox"] {
+    margin-right: 5px;
+    margin-bottom: 15px;
+}
+
+
+
+
